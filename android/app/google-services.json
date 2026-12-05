@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1059372775057",
+    "project_id": "taskfloewusam2026",
+    "storage_bucket": "taskfloewusam2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1059372775057:android:f255291afc1425f0de3130",
+        "android_client_info": {
+          "package_name": "com.example.agente_tareas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWdAyh4f3l6wo6e0lAY_G9tUvuv1KpaRE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
